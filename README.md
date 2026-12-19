@@ -458,4 +458,4 @@ The technique is simple to implement, but its effectiveness depends on the datas
 
 ---
 
-**If you find this project useful, consider giving the repository a star!**
+**If you find this project useful, consider giving the repository a star**
